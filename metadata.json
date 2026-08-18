@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Remix: Remix: Remix:  Aafreen",
+  "description": "An immersive call-simulated AI companion named Sarah who chats in sweet colloquial Banglish and tracks daily healthy-habit checklist progress.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
